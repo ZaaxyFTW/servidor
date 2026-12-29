@@ -1,2 +1,2 @@
 # Servidor de salas de SIMURACING. Los juegos leen esta direccion al abrir el online y cada 5 minutos.
-79.112.169.81
+85.215.183.248
