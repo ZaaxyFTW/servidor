@@ -1,9 +1,9 @@
-version 0.1.7
-archivo https://github.com/ZaaxyFTW/servidor/releases/download/v0.1.7/SIMURACING_0.1.7_Instalador.exe
-tamano 563782538
-sha256 180d752c339bd9f793d8178dc0cd56e56bc46a736d2c14633c70810ffc0e5a94
-nota Más empuje al salir de las curvas
-nota Pasarse del límite cuesta más
-nota En boxes frenas, esperas el verde y sales tú
-nota Los límites miran cada rueda y te la dibujan
-firma daf1dab6fbe312ff2fbf45608cd2dd192a8b5b2b13abfb2ed10394e6ec05ed0e0d30fda5f1191a4d6abd433bccb63870b7f3878a76a3f515f35364a1aa15ed2c
+version 0.1.8
+archivo https://github.com/ZaaxyFTW/servidor/releases/download/v0.1.8/SIMURACING_0.1.8_Instalador.exe
+tamano 563752181
+sha256 8e233092c97fc1b719d3f7db880638e9836fec4990527f59acf4d3021e90614f
+nota Reglajes corregidos: menos trompos al dar gas
+nota Menos agarre en curva rápida
+nota La suspensión influye más
+nota Girar de más se paga
+firma ed06824d51108a392c2acc8df98109c28ae57a1e40603501d5b6c24a5a449421e47b81fff2a392b2189b7667dc52fcfcbfcd86d5e0c928995497843c96d6c0cc
