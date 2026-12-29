@@ -1,0 +1,8 @@
+version 0.1.6
+archivo https://github.com/ZaaxyFTW/servidor/releases/download/v0.1.6/SIMURACING_0.1.6_Instalador.exe
+tamano 563761379
+sha256 ee2a1ce9ce7d74c85464fe22146111ba71f0e8aa1c6efbb63b33821ff1a5f018
+nota El juego se actualiza solo
+nota Los límites ya no cuentan por un centímetro
+nota La goma se ensucia mucho menos, y sin color tierra
+firma 7b855d5e7007f931fd2cab7c8fb025dc6442199ebc73eab2054b0f67475ad87367684a630299555f1b4a5de7b0beab13084e4e53215ca01d2bab9c48c81e2e41
