@@ -1,8 +1,9 @@
-version 0.1.6
-archivo https://github.com/ZaaxyFTW/servidor/releases/download/v0.1.6/SIMURACING_0.1.6_Instalador.exe
-tamano 563761379
-sha256 ee2a1ce9ce7d74c85464fe22146111ba71f0e8aa1c6efbb63b33821ff1a5f018
-nota El juego se actualiza solo
-nota Los límites ya no cuentan por un centímetro
-nota La goma se ensucia mucho menos, y sin color tierra
-firma 7b855d5e7007f931fd2cab7c8fb025dc6442199ebc73eab2054b0f67475ad87367684a630299555f1b4a5de7b0beab13084e4e53215ca01d2bab9c48c81e2e41
+version 0.1.7
+archivo https://github.com/ZaaxyFTW/servidor/releases/download/v0.1.7/SIMURACING_0.1.7_Instalador.exe
+tamano 563782538
+sha256 180d752c339bd9f793d8178dc0cd56e56bc46a736d2c14633c70810ffc0e5a94
+nota Más empuje al salir de las curvas
+nota Pasarse del límite cuesta más
+nota En boxes frenas, esperas el verde y sales tú
+nota Los límites miran cada rueda y te la dibujan
+firma daf1dab6fbe312ff2fbf45608cd2dd192a8b5b2b13abfb2ed10394e6ec05ed0e0d30fda5f1191a4d6abd433bccb63870b7f3878a76a3f515f35364a1aa15ed2c
