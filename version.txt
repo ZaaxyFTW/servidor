@@ -1,9 +1,7 @@
-version 0.1.8
-archivo https://github.com/ZaaxyFTW/servidor/releases/download/v0.1.8/SIMURACING_0.1.8_Instalador.exe
-tamano 563752181
-sha256 8e233092c97fc1b719d3f7db880638e9836fec4990527f59acf4d3021e90614f
-nota Reglajes corregidos: menos trompos al dar gas
-nota Menos agarre en curva rápida
-nota La suspensión influye más
-nota Girar de más se paga
-firma ed06824d51108a392c2acc8df98109c28ae57a1e40603501d5b6c24a5a449421e47b81fff2a392b2189b7667dc52fcfcbfcd86d5e0c928995497843c96d6c0cc
+version 0.1.9
+archivo https://github.com/ZaaxyFTW/servidor/releases/download/v0.1.9/SIMURACING_0.1.9_Instalador.exe
+tamano 563751823
+sha256 7a2c39a782e26d8e488153fec45e9abf3d42384fe1df556e3472023564d38d24
+nota Arreglado: los avisos de «Algo va raro» se perdían
+nota Cada aviso lleva los últimos segundos de conducción
+firma a3d55e2c8818993a3cd264e35ac78b72a71fa4508f56b85323082ddbf87a14c38dc67837bb7ab6bcf897486992200c413074de2e5b2ce5491485a39209a0e455
