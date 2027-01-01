@@ -1,7 +1,8 @@
-version 0.1.9
-archivo https://github.com/ZaaxyFTW/servidor/releases/download/v0.1.9/SIMURACING_0.1.9_Instalador.exe
-tamano 563751823
-sha256 7a2c39a782e26d8e488153fec45e9abf3d42384fe1df556e3472023564d38d24
-nota Arreglado: los avisos de «Algo va raro» se perdían
-nota Cada aviso lleva los últimos segundos de conducción
-firma a3d55e2c8818993a3cd264e35ac78b72a71fa4508f56b85323082ddbf87a14c38dc67837bb7ab6bcf897486992200c413074de2e5b2ce5491485a39209a0e455
+version 0.1.10
+archivo https://github.com/ZaaxyFTW/servidor/releases/download/v0.1.10/SIMURACING_0.1.10_Instalador.exe
+tamano 563758936
+sha256 c0e73a2c56af89a016024f761775b7508590de44292e0b4ced83ef4a3a47e941
+nota Diez coches de 2024 con su batería, sus gomas y DRS
+nota La batería de 2026 ya no se corta en la recta
+nota Frenadas fuertes más estables
+firma fdda600ed0bbff4e7eb981d9165f533c1e8ae1ffdddc32a466ae85e0fbce8d6b29117c046e3fbcac011b69ac35ebc23069e0a32af5c17db8f0109885dc0fc1f8
